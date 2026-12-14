@@ -8,6 +8,8 @@ Previews web do boletim mensal da Bimeda, para aprovação do cliente, e hospeda
 - `outubro.html` | boletim de outubro/2026, opção 1 (sem a vitrine de produtos)
 - `outubro-produtos.html` | boletim de outubro/2026, opção 2 (com a vitrine, enviada)
 - `novembro.html` | boletim de novembro/2026
+- `dezembro.html` | boletim de dezembro/2026
+- `images/dezembro-2026/` | imagens do mês de dezembro
 - `images/novembro-2026/` | imagens do mês de novembro
 - `images/outubro-2026/` | imagens do mês (URL pública, também usada para importar no RD)
 - `images/` | imagens (também servem de URL pública para o RD)
